@@ -1,0 +1,51 @@
+# Ignore dependencies that are managed with Composer.
+/vendor/
+/web/core/
+/web/modules/contrib/
+/web/themes/contrib/
+/web/profiles/contrib/
+/web/libraries/
+
+# Ignore configuration files that may contain sensitive information.
+/web/sites/*/*settings*.php
+!/web/sites/*/default.settings.php
+/web/sites/*/*services*.yml
+!/web/sites/*/default.services.yml
+
+# Ignore paths that contain user-generated content.
+/web/sites/*/files
+/web/sites/*/private
+
+# Ignore multi-site test environment.
+/web/sites/simpletest
+
+# Node / frontend dependencies.
+node_modules/
+
+# Patch/diff artifacts.
+*.patch
+*.diff
+*.orig
+*.rej
+interdiff*.txt
+
+# Emacs artifacts.
+*~
+\#*\#
+
+# VI swap file.
+*.swp
+
+# Hidden / OS files.
+.DS*
+.project
+
+# Windows links.
+*.lnk
+
+# Temporary files.
+tmp*
+
+# Exclude IDE's project directory.
+nbproject
+.idea
